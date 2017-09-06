@@ -1,7 +1,8 @@
 ## **Task1:**
 Read a file which includes at least two paragraphs. Calculate the word frequency for each word in the file. 
 
-**Code Link :** https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment1/WordFrequency.py
+**Code Link :** 
+https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment1/WordFrequency.py
 
 **Code Screenshot**:
 ![](https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment1/Screenshot/Q1C1.PNG)
@@ -25,6 +26,9 @@ The exception for incorrect file name is not handled-
 ## **Task 2**
 Write a Python program to check if a string contains all letters of the alphabet
 
+**Code Link:**
+https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment1/AllLettersAlphabet.py
+
 **Code Screenshot:**
 ![](https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment1/Screenshot/Q2C.PNG)
 
@@ -34,6 +38,9 @@ Write a Python program to check if a string contains all letters of the alphabet
 
 ## **Task 3**
 Write a Python program to find those numbers which are divisible by 5 and multiple of 2, between 700 and 1700
+
+**Code Link:**
+https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment1/DivisibleMultiple.py
 
 **Code Screenshot:**
 ![](https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment1/Screenshot/Q3C.PNG)

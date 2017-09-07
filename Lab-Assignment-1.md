@@ -59,6 +59,6 @@ What is the difference between JVM and the Python interpreter?
 
 1. A Java compiler converts Java language into a byte-code stream no different than a C compiler converts C Language programs into assembly code. An interpreter on the other hand doesn't really convert the program into any well defined intermediate form, it just takes the program actions as a matter of the process of interpreting the source.
 
-2. Another test of the difference between a VM and an interpreter is whether you think of it as being language independent. Java VM is not really Java specific. A compiler made from other languages that can be run on the JVM. On the other hand, compiling some other language other than Python into Python for interpretation by the Python interpreter is not possible.
+2. Another difference between a VM and an interpreter is being language independent. Java VM is not Java specific. A compiler made from other languages that can be run on the JVM. On the other hand, compiling some other language other than Python into Python for interpretation by the Python interpreter is not possible.
 
 REF: https://stackoverflow.com/questions/441824/java-virtual-machine-vs-python-interpreter-parlance

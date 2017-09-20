@@ -45,6 +45,7 @@ https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment2/Task3.p
 https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment2/Screenshots/T3%20Output.txt
 
 **Output Screenshot:**
+
 ![](https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment2/Screenshots/T3O1.PNG)
 ![](https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment2/Screenshots/T3O2.PNG)
 ![](https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment2/Screenshots/T3O3.PNG)
@@ -59,7 +60,7 @@ https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment2/Task4.p
 
 **Code Screenshot:**
 ![](https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment2/Screenshots/T4C1.PNG)
-![](https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment2/Screenshots/T4C1.PNG)
+![](https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment2/Screenshots/T4C2.PNG)
 
 **Output Link:**
 https://github.com/AvniM/PythonLabAssignments/blob/master/LabAssignment2/Screenshots/T4%20Output.txt

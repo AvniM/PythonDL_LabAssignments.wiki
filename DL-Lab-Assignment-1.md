@@ -8,7 +8,7 @@ https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment1/S
 https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment1/Data/Iris.csv
 
 **Report Link:**
-![](https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment1/Documentation/DL_Lab1_Report.docx)
+https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment1/Documentation/DL_Lab1_Report.docx
 
 **Code Screenshot:**
 ![](https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment1/Documentation/L1C1.PNG)
@@ -19,7 +19,7 @@ https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment1/D
 ![](https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment1/Documentation/L1O.PNG)
 
 **Output Link:**
-![](https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment1/Documentation/L1%20Output.txt)
+https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment1/Documentation/L1%20Output.txt
 
 **Graph Screenshot:**
 ![](https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment1/Documentation/L1Graph.PNG)

@@ -15,3 +15,4 @@ https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment2/D
 
 **Graph Screenshot:**
 ![](https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment2/Documentation/tb.PNG)
+![](https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment2/Documentation/tensorboard.png)

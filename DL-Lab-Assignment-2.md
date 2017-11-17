@@ -10,7 +10,7 @@ https://www.kaggle.com/cfpb/us-consumer-finance-complaints
 **Report Link:**
 https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment2/Documentation/DL_Lab2_Report.docx
 
-**Screenshot:**
+**Code and Output Screenshot:**
 ![](https://github.com/AvniM/PythonDL_LabAssignments/blob/master/DL_LabAssignment2/Documentation/sc.PNG)
 
 **Graph Screenshot:**

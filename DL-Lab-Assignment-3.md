@@ -1,6 +1,10 @@
 ## **Task:**
 Comparison Standard RNN, LSTM and CNN models for Text Classification
 
+**Dataset used**
+IMDB Movie review dataset for sentiment classification
+Class Labels : Positive, Negative
+
 **Code Link:**
 https://github.com/AvniM/PythonDL_LabAssignments/tree/master/DL_LabAssignment3/Source/DeepLearningLab3
 
